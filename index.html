@@ -1,14 +1,252 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sameh Alouthman</title>
-    <script type="module" crossorigin src="/assets/index-C6SRqFX6.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DtCQnwzP.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sameh Alouthman — Frontend Developer</title>
+<meta name="description" content="Sameh Alouthman is a junior frontend developer from Damascus building responsive React interfaces and MERN Stack applications." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e5a4d'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23f6efe3' font-family='Georgia'>S</text></svg>" />
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Sameh Alouthman home">S<span>.</span></a>
+  <nav class="nav-links" aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+    <a class="btn btn-small" href="#contact">Let's talk</a>
+    <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="dot"></span> Damascus, Syria · Open to remote &amp; local roles</p>
+      <h1>Hi, I'm Sameh.<br />I build interfaces<br /><em>people enjoy using.</em></h1>
+      <p class="hero-sub">Junior frontend developer working with <strong>React</strong> and the <strong>MERN Stack</strong>. I care about the small details — the hover that feels right, the layout that breathes, the page that loads fast on a slow connection.</p>
+      <p class="typing-line">Currently focused on <span id="typed"></span><span class="caret">|</span></p>
+      <div class="hero-cta">
+        <a class="btn" href="#projects">See my projects ↓</a>
+        <a class="btn btn-ghost" href="https://github.com/sameh-alouthman" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/sameh-alouthman-4835bb376/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong data-count="3">0</strong><span>team projects shipped</span></li>
+        <li><strong data-count="6">0</strong><span>months MERN fellowship</span></li>
+        <li><strong data-count="15">0</strong><span>+ tools in my stack</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-art reveal">
+      <div class="arch">
+        <img src="assets/sameh.jpg" alt="Portrait of Sameh Alouthman" loading="eager" />
+        <div class="arch-shade"></div>
+        <div class="code-card">
+          <div class="code-head"><i></i><i></i><i></i><span>sameh.jsx</span></div>
+<pre><code><span class="k">const</span> sameh = {
+  role: <span class="s">"Frontend Developer"</span>,
+  stack: [<span class="s">"React"</span>, <span class="s">"Node"</span>, <span class="s">"MongoDB"</span>],
+  coffee: <span class="k">true</span>,
+  hireable: <span class="k">true</span>
+};</code></pre>
+        </div>
+        <div class="badge badge-react">⚛ React.js</div>
+        <div class="badge badge-mern">MERN Stack</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>React.js ✦ JavaScript ✦ TypeScript ✦ Tailwind CSS ✦ Node.js ✦ Express ✦ MongoDB ✦ Socket.io ✦ REST APIs ✦ JWT ✦ Git ✦ Figma ✦&nbsp;</span>
+      <span>React.js ✦ JavaScript ✦ TypeScript ✦ Tailwind CSS ✦ Node.js ✦ Express ✦ MongoDB ✦ Socket.io ✦ REST APIs ✦ JWT ✦ Git ✦ Figma ✦&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">01 — About me</p>
+      <h2>From control systems<br />to <em>clean interfaces.</em></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>My background is in electro-mechanical control systems, which taught me how things work under the surface. When I moved into web development, that mindset stayed with me: I like understanding the whole system, then making the part people touch feel simple.</p>
+        <p>In 2025 I completed the <strong>Bytes4Future fellowship</strong> with the Aga Khan Foundation — six months of building full-stack applications in a team, mentored weekly by Run Code School in Portugal, ending with a hackathon presentation of our final project.</p>
+        <p>These days I'm looking for my first frontend role, remote or here in Syria, where I can keep learning fast and ship work I'm proud of.</p>
+        <div class="about-facts">
+          <div><span>Based in</span><strong>Damascus, Syria</strong></div>
+          <div><span>Languages</span><strong>Arabic · English</strong></div>
+          <div><span>Focus</span><strong>React &amp; UI details</strong></div>
+          <div><span>Status</span><strong class="green">Available now</strong></div>
+        </div>
+      </div>
+      <figure class="about-photo reveal">
+        <img src="assets/about.jpg" alt="Laptop with code on screen" loading="lazy" />
+        <figcaption>Where most of my learning happens — one project at a time.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="section-head reveal">
+      <p class="eyebrow">02 — Skills</p>
+      <h2>What I work with</h2>
+      <p class="section-sub">Tap a category to filter. Frontend is where I'm strongest — the rest is what lets me build complete products.</p>
+    </div>
+    <div class="filters reveal" role="tablist" aria-label="Skill categories">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="frontend">Frontend</button>
+      <button class="chip" data-filter="backend">Backend</button>
+      <button class="chip" data-filter="tools">Tools</button>
+    </div>
+    <ul class="skills-grid reveal" id="skillsGrid"></ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">03 — Selected projects</p>
+      <h2>Things I've built<br />with <em>real teams.</em></h2>
+    </div>
+
+    <article class="project reveal">
+      <div class="project-media mock mock-maamar" aria-hidden="true">
+        <div class="mock-window">
+          <div class="mock-bar"><i></i><i></i><i></i><span>maamar — find a home</span></div>
+          <div class="mock-search"><span>⌕ Search by area…</span><b>Filter</b></div>
+          <div class="mock-cards">
+            <div class="mock-card"><div class="mock-thumb t1"></div><strong>Damascus · Mazzeh</strong><small>3 rooms · 120 m²</small><em>$45,000</em></div>
+            <div class="mock-card"><div class="mock-thumb t2"></div><strong>Aleppo · Furqan</strong><small>2 rooms · 85 m²</small><em>$28,500</em></div>
+            <div class="mock-card"><div class="mock-thumb t3"></div><strong>Latakia · Corniche</strong><small>4 rooms · 160 m²</small><em>$72,000</em></div>
+          </div>
+        </div>
+        <span class="project-tag">Team of 4 · 2025</span>
+      </div>
+      <div class="project-body">
+        <h3>Maamar Real Estate Platform</h3>
+        <p>A collaborative MERN platform for listing and browsing properties, with search and filtering by price and location, JWT authentication, seller contact by email, and an admin dashboard. I contributed as part of a four-member team during my fellowship.</p>
+        <ul class="tags"><li>React</li><li>Tailwind CSS</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul>
+        <a class="project-link" href="https://github.com/Sameh-Alouthman/maamar-platform" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="project project-flip reveal">
+      <div class="project-media mock mock-chat" aria-hidden="true">
+        <div class="mock-phone">
+          <div class="mock-chat-head"><span class="avatar">S</span><div><strong>Sparx Chat</strong><small>online now</small></div></div>
+          <div class="bubbles">
+            <p class="bubble in">Hey! Did the new build go live?</p>
+            <p class="bubble out">Yes — real-time messages are working ⚡</p>
+            <p class="bubble in">Socket.io feels instant.</p>
+            <p class="bubble out">History is saved in MongoDB too.</p>
+            <p class="bubble typing"><i></i><i></i><i></i></p>
+          </div>
+          <div class="mock-input"><span>Type a message…</span><b>➤</b></div>
+        </div>
+        <span class="project-tag">Real-time · Socket.io</span>
+      </div>
+      <div class="project-body">
+        <h3>Sparx Chat</h3>
+        <p>Real-time one-to-one messaging built with Socket.io — authentication, message history stored in MongoDB, and a responsive React interface that feels at home on mobile and desktop. Still improving it, one feature at a time.</p>
+        <ul class="tags"><li>React</li><li>Socket.io</li><li>Node.js</li><li>MongoDB</li><li>Mongoose</li><li>Tailwind CSS</li></ul>
+        <a class="project-link" href="https://github.com/Sameh-Alouthman/Chat" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="project reveal">
+      <div class="project-media mock mock-kids" aria-hidden="true">
+        <span class="shape s-circle"></span><span class="shape s-star">★</span>
+        <span class="shape s-plus">+</span><span class="shape s-ring"></span>
+        <div class="mock-quiz">
+          <p class="quiz-q">What is 7 × 8?</p>
+          <div class="quiz-opts"><span>54</span><span class="correct">56 ✓</span><span>63</span></div>
+          <div class="quiz-bar"><i></i></div>
+          <small>Math · Level 4 · ⭐⭐⭐</small>
+        </div>
+        <span class="project-tag">Education · Ages 10+</span>
+      </div>
+      <div class="project-body">
+        <h3>Kids Scholar Educational Platform</h3>
+        <p>Interactive educational games for children aged 10+, covering math, science, and language skills. Built collaboratively with developers and educators, with a playful, responsive interface designed to keep kids curious.</p>
+        <ul class="tags"><li>React</li><li>Tailwind CSS</li><li>Interactive games</li><li>Responsive design</li></ul>
+        <a class="project-link" href="https://github.com/Sameh-Alouthman/kids-Schooler" target="_blank" rel="noopener">View on GitHub <span>→</span></a>
+      </div>
+    </article>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" class="section section-alt">
+    <div class="section-head reveal">
+      <p class="eyebrow">04 — Journey</p>
+      <h2>How I got here</h2>
+    </div>
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="t-date">Feb — Jul 2025</span>
+        <div>
+          <h3>MERN Stack Development Fellowship</h3>
+          <p class="t-org">Bytes4Future · Aga Khan Foundation, Damascus</p>
+          <p>Six months building full-stack web applications with MongoDB, Express, React, and Node — REST APIs, JWT authentication, weekly mentoring from Run Code School (Portugal), team projects, and a final hackathon presentation.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="t-date">Apr — Dec 2024</span>
+        <div>
+          <h3>Front-End Development Training</h3>
+          <p class="t-org">Online training program</p>
+          <p>HTML, CSS, JavaScript, and React.js, with RESTful API integration — the foundation everything else is built on.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="t-date">2018 — 2022</span>
+        <div>
+          <h3>Electro-mechanical Control Systems</h3>
+          <p class="t-org">Intermediate Institute of Automatic Control</p>
+          <p>Diploma studies in control systems — where my habit of understanding how systems behave really started.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="contact-card reveal">
+      <p class="eyebrow light">05 — Contact</p>
+      <h2>Have a role in mind?<br /><em>Let's talk.</em></h2>
+      <p>I'm actively looking for a junior frontend opportunity — remote or in Syria. The fastest way to reach me is email.</p>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="mailto:samehalouthman@gmail.com">samehalouthman@gmail.com</a>
+        <button class="btn btn-outline-light" id="copyEmail" type="button">Copy email</button>
+      </div>
+      <div class="contact-links">
+        <a href="https://github.com/sameh-alouthman" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/sameh-alouthman-4835bb376/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Sameh Alouthman · Built with HTML, CSS &amp; JavaScript</p>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
 </html>
